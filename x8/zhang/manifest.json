@@ -1,0 +1,80 @@
+{
+  "schema_version": 1,
+  "extractor": "x8/scripts/extract_zhang.py",
+  "source_dir": "x8/zhang",
+  "count": 8,
+  "files": [
+    {
+      "set": "x8-01",
+      "source_file": "[1.2]--肖八第一套卷「公众号：猴子考研」免费分享.doc",
+      "sha256": "41476de0130ac47761ae4730ffa991418b646a970d309aaf005b5a41e4dcce95",
+      "bytes": 51673,
+      "raw_paragraphs": 2,
+      "extracted_lines": 270,
+      "chars": 36685
+    },
+    {
+      "set": "x8-02",
+      "source_file": "[1.3]--肖八第二套卷「公众号：猴子考研」免费分享.doc",
+      "sha256": "6ff49425bffc47cde52502fe49c83d946a3fe79049ad83d09e33bea16386c42b",
+      "bytes": 47801,
+      "raw_paragraphs": 2,
+      "extracted_lines": 241,
+      "chars": 32419
+    },
+    {
+      "set": "x8-03",
+      "source_file": "[1.4]--肖八第三套卷「公众号：猴子考研」免费分享.doc",
+      "sha256": "ee6cfcbfacc674b24e5587fd4d071d1226e4d75c3e437fd640feda4b41af96dc",
+      "bytes": 50625,
+      "raw_paragraphs": 2,
+      "extracted_lines": 258,
+      "chars": 34805
+    },
+    {
+      "set": "x8-04",
+      "source_file": "[1.5]--肖八第四套卷「公众号：猴子考研」免费分享.doc",
+      "sha256": "92e99874257458f958b8dea2c815353317c6da4c4cd47057b0cc3fd95c46a869",
+      "bytes": 47717,
+      "raw_paragraphs": 2,
+      "extracted_lines": 245,
+      "chars": 32295
+    },
+    {
+      "set": "x8-05",
+      "source_file": "[1.6]--肖八第五套卷「公众号：猴子考研」免费分享.docx",
+      "sha256": "65e5375ff45a9c419ce691a117a5772eb5a136f8e446d793e6bf8dc7b81fe568",
+      "bytes": 52000,
+      "raw_paragraphs": 805,
+      "extracted_lines": 805,
+      "chars": 34203
+    },
+    {
+      "set": "x8-06",
+      "source_file": "[1.7]--肖八第六套卷「公众号：猴子考研」免费分享.docx",
+      "sha256": "32755ce0f6b94b0b6f83b3a7923c3eb1ea6df0166d4e2cd6f38a105a444792cc",
+      "bytes": 56715,
+      "raw_paragraphs": 866,
+      "extracted_lines": 866,
+      "chars": 37844
+    },
+    {
+      "set": "x8-07",
+      "source_file": "[1.8]--肖八第七套卷「公众号：猴子考研」免费分享.docx",
+      "sha256": "d09648a4514d9117f14aeab50965b4b0b93d7c8e89d126596af19a1c75cb2a10",
+      "bytes": 55097,
+      "raw_paragraphs": 864,
+      "extracted_lines": 864,
+      "chars": 37146
+    },
+    {
+      "set": "x8-08",
+      "source_file": "[1.9]--肖八第八套卷「公众号：猴子考研」免费分享.docx",
+      "sha256": "44eb5b77435f7eb2f76c61cf8405ba20de50625eca0449d2c7acc3e6e84b1025",
+      "bytes": 55689,
+      "raw_paragraphs": 872,
+      "extracted_lines": 872,
+      "chars": 37220
+    }
+  ]
+}
