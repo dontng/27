@@ -21,12 +21,13 @@
 
 ## 材料分析题
 
-[分析题总入口与 4 行框模具](analysis-writing/README.md) · 按题位 5 份完整通关手册：[**34 马原**](analysis-writing/q34.md) · [**35 新思想**](analysis-writing/q35.md) · [**36 史纲**](analysis-writing/q36.md) · [**37 思法**](analysis-writing/q37.md) · [**38 当代**](analysis-writing/q38.md)（每份均含本题位 8 套总表、保底骨架与折叠盲练）。
+[分析题总入口与 4 行框模具](analysis-writing/README.md) · 按题位 5 份完整通关手册：[**34 马原**](analysis-writing/q34.md)（已并入全 8 套考前分级与肖八未覆盖真题盲区补漏） · [**35 新思想**](analysis-writing/q35.md) · [**36 史纲**](analysis-writing/q36.md) · [**37 思法**](analysis-writing/q37.md) · [**38 当代**](analysis-writing/q38.md)（每份均含本题位 8 套总表、保底骨架与折叠盲练）。
 
-## 本人刷题记录
+## 本人刷题与精讲资料
 
 - [选择题训练与复盘安排](mc-sop.md)：明确知识依据、选项辨析与适用边界，按约40分钟安排做题、复盘与隔天验收。
-- [**考前 26 天抢分底牌**](guide/must-grab-cheatsheet.md) · [分卷逐题指南（guide/）](guide/README.md)：已完成第 1～4 套 v4（26 天考前抢分版，共 132 题）与第 1～3 套 v3 全选项表格查证版；收拢至多选防全选止血、必抢题保留 Markdown 视觉加速、1 分冷门新文件单选战略放手。
+- [**考前抢分底牌（全 8 套）**](guide/must-grab-cheatsheet.md) · [分卷逐题指南（guide/）](guide/README.md)：已完成全部 **第 1～8 套 v4**（共 264 题，其中第 1～4 套含实刷盘口、第 5～8 套已融合张修齐精讲干货并预留实刷回填）与第 1～3 套 v3 全选项表格查证版；收拢至多选防全选止血、必抢题保留 Markdown 视觉加速、1 分冷门新文件单选战略放手。
+- [**张修齐精讲笔记（zhang/）**](zhang/README.md)：已完成 1～8 套直播带刷 Word 逐字稿的去水清洗、纠错与正答核验（264/264 题对齐），原件保留不动并附 SHA256 校验清单 [`manifest.json`](zhang/manifest.json)。
 - [进入刷题记录](records/README.md)：已归档第 1～4 套真实手写卷（15 → 18 → 19 → 24/50）、官方校准逐题记录与复盘报告，与 `solutions/` 的 AI 候选解答分开管理。
 
 ## 真题样式 HTML
@@ -39,6 +40,7 @@
 
 ## 脚本
 
+- `scripts/extract_zhang.py`：解析 `x8/zhang/` 全部 8 份 Word OOXML 逐字稿，生成 `x8/zhang/manifest.json`（含 SHA256）与本地纯文本缓存。
 - `scripts/export_pdf.py`：读取最新HTML和打印CSS，导出同目录同名PDF，核对全部正文并保存哈希。
 - `scripts/build_html.py`：从校订 Markdown 生成八套独立 HTML，逐题核对正文字符及结构；样式来自 `scripts/exam.css`，交互复用 `tools/papers/exam.js`。
 - `scripts/split_pdf.py`：依照已查看的八套卷边界拆分，并逐页比较渲染结果。
