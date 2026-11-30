@@ -38,12 +38,11 @@
 
 - **肖八总入口**：[x8/README.md](x8/README.md)（[分析题预热 x8/analysis/](x8/analysis/README.md) · [选择题底牌与 v4](x8/guide/README.md) · [实刷记录](x8/records/README.md)）
 - **张修齐冲刺课**：[x8/zhang/README.md](x8/zhang/README.md)（[肖八 8 套精讲](x8/zhang/README.md) · [**冲刺十页纸 6 讲精讲+注解**](x8/zhang/ten-pages/README.md)）
-- **腿姐技巧课（只掐尖看 7 篇，其余 13 篇跳过）**：史纲 [07](tips/explain/07--史纲选择题技巧1.md)/[08](tips/explain/08--史纲选择题技巧2.md) > 思法 [11](tips/explain/11--思修法基选择题技巧1.md)/[12](tips/explain/12--思修法基选择题技巧2.md) > 马原哲学 [1.1](tips/explain/%5B1.1%5D--马原选择题技巧1.md)/[1.2](tips/explain/%5B1.2%5D--马原选择题技巧2.md)/[1.3](tips/explain/%5B1.3%5D--马原选择题技巧3.md)
+- **选择题 5 秒速查武器库（[tips/](tips/README.md)）**：[马原秒判与避坑](tips/mayuan-traps.md) · [史纲时间线与会议](tips/shigang-timeline.md) · [思法 5 分与新思想定性](tips/sifa-and-maote.md)（已从 20 讲榨干重构为 3 张极简表）
 
 ---
 
 ## 三、冻结的后台资料（零维护，仅按需反查）
 
 - [历年真题（papers/）](papers/README.md)：2021—2026 真题与时政化命题分析（考前校准手感用）。
-- [背诵手册与带背（src/subtitles/）](src/subtitles/README.md)：远水救不了近火，仅作概念后台字典。
-- [背诵手册原文（references/xiaoxiurong/）](references/xiaoxiurong/README.md) · [早先资料（src/）](src/) · [历史策略（suggest/）](suggest/README.md) · `tools/`。
+- [背诵手册原文（references/xiaoxiurong/）](references/xiaoxiurong/README.md) · [历史策略（suggest/）](suggest/README.md) · `tools/`（原 `src/` 与旧版 `tips/bank/`、`tips/explain/` 已下线至 Git 历史）。
