@@ -9,7 +9,7 @@
 | 入口 | 用途与当前进度 |
 | :--- | :--- |
 | [**选择题抢分底牌 & 分卷 v4（guide/）**](guide/README.md) | [**考前抢分底牌（全 8 套）**](guide/must-grab-cheatsheet.md) · [可迁移逻辑总表](guide/v4-logic-index.md) · [训练 SOP](guide/mc-sop.md) · 全 8 套 v4（共 264 题，第 1～4 套含实刷盘口，第 5～8 套已融合张修齐精讲） |
-| [**分析题五题位通关手册（analysis-writing/）**](analysis-writing/README.md) | [**34 马原**](analysis-writing/q34.md) · [**35 新思想**](analysis-writing/q35.md) · [**36 史纲**](analysis-writing/q36.md) · [**37 思法**](analysis-writing/q37.md) · [**38 当代**](analysis-writing/q38.md)（每份含 8 套总表、保底骨架与折叠盲练） |
+| [**分析题预热手册（analysis/）**](analysis/README.md) | [**34 马原**](analysis/q34.md) · [**35 新思想**](analysis/q35.md) · [**36 史纲**](analysis/q36.md) · [**37 思法**](analysis/q37.md) · [**38 当代**](analysis/q38.md)（零基础抄材料三刀法 + 张修齐十页纸模板实战试答） |
 | [**本人实刷记录与复盘（records/）**](records/README.md) | 已归档第 1～4 套手写卷（`15 → 18 → 19 → 24/50`）、官方校准逐题记录与错题复盘 |
 | [**张修齐肖八精讲笔记（zhang/）**](zhang/README.md) | 全 8 套去水清洗与正答核验笔记（264/264 题对齐），原件已统一归档于 `zhang/sources/` 并附 SHA256 清单 |
 
@@ -41,5 +41,5 @@
 - 全部 OCR 校订、HTML/PDF 排版导出、逐字稿提取与校验脚本均存放于 `scripts/`：
   - `scripts/extract_zhang.py`：解析 `x8/zhang/sources/` 全部 8 份肖八逐字稿并更新 `x8/zhang/manifest.json`。
   - `scripts/extract_ten_pages.py`：解析 `x8/zhang/ten-pages/sources/` 全部 6 份十页纸逐字稿并更新 `x8/zhang/ten-pages/manifest.json`。
-  - `scripts/build_html.py` / `scripts/export_pdf.py` / `scripts/build_analysis_by_question.py`：生成试卷 HTML、PDF 与分析题题位手册。
+  - `scripts/build_html.py` / `scripts/export_pdf.py`：生成试卷 HTML 与 PDF。
 - 校订与版式复核记录：[第二轮复核报告](scripts/audit/round2.md) · [HTML 版式复核](scripts/html-layout-review.md)。

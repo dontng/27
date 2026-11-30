@@ -1,6 +1,6 @@
 # 张修齐肖八精讲笔记（1～8 套去水清洗版）
 
-[返回肖八总入口](../README.md) · [**冲刺十页纸**](ten-pages/README.md) · [v4 逐题指南](../guide/README.md) · [考前抢分底牌](../guide/must-grab-cheatsheet.md) · [第 34 题马原通关手册](../analysis-writing/q34.md)
+[返回肖八总入口](../README.md) · [**冲刺十页纸**](ten-pages/README.md) · [v4 逐题指南](../guide/README.md) · [考前抢分底牌](../guide/must-grab-cheatsheet.md) · [第 34 题马原预热手册](../analysis/q34.md)
 
 本目录存放 27 肖八第 1～8 套直播带刷的原始 Word 逐字稿（已去除公众号水印名并统一归档至 `sources/`，共约 28.3 万字）以及去水清洗、纠错对齐后的结构化笔记 [`notes/`](notes/)。
 

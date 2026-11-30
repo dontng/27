@@ -9,7 +9,7 @@
 ## 当前唯一活跃主线
 
 1. **当前主战场：[肖八（x8/）](x8/README.md)**
-   - **肖八高频入口**：[**选择题抢分底牌（全 8 套）**](x8/guide/must-grab-cheatsheet.md) · [分卷指南 v4（全 8 套）](x8/guide/README.md) · [分析题五题位通关手册](x8/analysis-writing/README.md) · [本人实刷记录（15→18→19→24）](x8/records/README.md)
+   - **肖八高频入口**：[**选择题抢分底牌（全 8 套）**](x8/guide/must-grab-cheatsheet.md) · [分卷指南 v4（全 8 套）](x8/guide/README.md) · [分析题预热手册（x8/analysis/）](x8/analysis/README.md) · [本人实刷记录（15→18→19→24）](x8/records/README.md)
    - **张修齐冲刺课（x8/zhang/）**：[肖八精讲笔记](x8/zhang/README.md) · [**冲刺十页纸（6 讲精讲+注解）**](x8/zhang/ten-pages/README.md)
    - **肖八原卷与答案**：[网页版目录](x8/html/index.html) · [排版 PDF](x8/pdf/) · [Markdown 文字稿](x8/md/) · [正式参考答案](x8/answers/README.md)
    - **完成标准**：不虚构错题，跑通“先做题记选择 → 对照正式参考答案核验 → 记录本人断点 → 无提示复测”闭环。
