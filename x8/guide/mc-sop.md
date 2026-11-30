@@ -1,6 +1,6 @@
 # 肖八选择题训练：把知识用于真题
 
-[逐题指南](guide/README.md) · [本次审核与真题对照](guide/audit-v3.md) · [刷题记录](records/README.md)
+[逐题指南](README.md) · [考前抢分底牌](must-grab-cheatsheet.md) · [刷题记录](../records/README.md)
 
 2026-11-18修订。目标是提高陌生真题选择题的得分。肖八用来暴露知识缺口、理解相邻概念、练习在材料中调用知识；AI的独立作答结果可作讨论材料，不能把“和AI同对同错”当最终验收。
 

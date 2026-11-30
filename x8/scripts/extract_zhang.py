@@ -84,8 +84,8 @@ def main() -> None:
     parser.add_argument(
         "--zhang-dir",
         type=Path,
-        default=Path("x8/zhang"),
-        help="Directory containing source Word files (default: x8/zhang)",
+        default=Path("x8/zhang/sources"),
+        help="Directory containing source Word files (default: x8/zhang/sources)",
     )
     parser.add_argument(
         "--out-dir",

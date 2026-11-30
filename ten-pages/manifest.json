@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "extractor": "x8/scripts/extract_ten_pages.py",
-  "source_dir": "x8/zhang/ten-pages/sources",
+  "source_dir": "ten-pages/sources",
   "count": 6,
   "files": [
     {

@@ -8,12 +8,10 @@
 
 ## 当前唯一活跃主线
 
-1. **当前主战场（11 月）：[肖八（x8/）](x8/README.md)**
-   - **目标**：只做第 1~33 题选择题（肖八分析题不整套背诵，仅可用少量时间练习“设问识别 → 原理定位 → 结合材料写几句”）。
-   - **入口**：
-     - 考前 26 天核心抓手：[**选择题抢分底牌（每天 5～10 分钟）**](x8/guide/must-grab-cheatsheet.md) · [分卷指南 v4（第 1～4 套）](x8/guide/README.md) · [本人实刷记录（15→18→19→24）](x8/records/README.md)
-     - 阅读/打印试卷：[网页版目录](x8/html/index.html) · [排版 PDF](x8/pdf/) · [Markdown 文字稿](x8/md/) · [正式参考答案](x8/answers/README.md)
-     - AI 候选作答参考：[x8/solutions/](x8/solutions/README.md)（独立归档，不与本人实刷混记）
+1. **当前主战场：[肖八（x8/）](x8/README.md) + [张修齐《冲刺十页纸》（ten-pages/）](ten-pages/README.md)**
+   - **肖八高频入口**：[**选择题抢分底牌（全 8 套）**](x8/guide/must-grab-cheatsheet.md) · [分卷指南 v4（全 8 套）](x8/guide/README.md) · [分析题五题位通关手册](x8/analysis-writing/README.md) · [本人实刷记录（15→18→19→24）](x8/records/README.md)
+   - **十页纸高频入口**：[**时政重点九面（上/下）**](ten-pages/README.md#模块-b十页纸时政重点九面当年必抢定性--历年真题排错基因库) · [**分析题前三页（34题马原）**](ten-pages/notes/06-analysis-first3pages.md) · [马政经原理与真题精讲](ten-pages/README.md#模块-a马政经专项突破原理重构--32-道历年真题全解)
+   - **肖八原卷与答案**：[网页版目录](x8/html/index.html) · [排版 PDF](x8/pdf/) · [Markdown 文字稿](x8/md/) · [正式参考答案](x8/answers/README.md)
    - **完成标准**：不虚构错题，跑通“先做题记选择 → 对照正式参考答案核验 → 记录本人断点 → 无提示复测”闭环。
 
 2. **下月主战场（12 月，待出）：肖四（`x4/`，暂不预建空目录）**
