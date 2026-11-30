@@ -82,19 +82,19 @@ def main() -> None:
     parser.add_argument(
         "--sources-dir",
         type=Path,
-        default=Path("ten-pages/sources"),
+        default=Path("x8/zhang/ten-pages/sources"),
         help="Directory containing source .docx files",
     )
     parser.add_argument(
         "--out-dir",
         type=Path,
-        default=Path("ten-pages/_raw"),
+        default=Path("x8/zhang/ten-pages/_raw"),
         help="Directory to write extracted UTF-8 .txt files",
     )
     parser.add_argument(
         "--manifest",
         type=Path,
-        default=Path("ten-pages/manifest.json"),
+        default=Path("x8/zhang/ten-pages/manifest.json"),
         help="Path to write manifest JSON",
     )
     args = parser.parse_args()
