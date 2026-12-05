@@ -4,10 +4,19 @@
 
 ---
 
-## 试题、网页交互与排版 PDF
+## 一、考前核心入口
 
-- **网页交互试卷**：[html/index.html](html/index.html)（沿用肖八及真题考场版式，支持选项自适应分列、答题留白切换与打印）
-- **原卷逐页校对**：全部 4 套共 152 题（单选 64 · 多选 68 · 材料分析 20）均经 42 页扫描原图逐页视觉校对并完成 HTML 往返逐字核验与 PDF 全文核验。
+| 入口 | 用途与内容 |
+| :--- | :--- |
+| [**分析题终极实战手册（analysis/）**](analysis/README.md) | [**34 马原**](analysis/q34.md) · [**35 新思想**](analysis/q35.md) · [**36 史纲**](analysis/q36.md) · [**37 思法**](analysis/q37.md) · [**38 当代**](analysis/q38.md)（全 4 套 20 题 40 问满配拆解：官方视觉校对参考答案 + 十页纸模板 + 抠材料改写 + 250 字考场范文） |
+| [**网页交互试卷（html/）**](html/index.html) | 沿用肖八及真题考场版式，支持选项自适应分列、答题留白切换与打印 |
+| [**原版 PDF 归档（pdf/）**](pdf/) | [原版试题 PDF](pdf/2027肖秀荣《4套卷》-试题.pdf) · [原版答案解析 PDF](pdf/2027肖秀荣《4套卷》-答案解析.pdf) · [附录 PDF](pdf/附录.pdf) |
+
+---
+
+## 二、分套试卷、排版 PDF 与校对记录
+
+> 全部 4 套共 152 题（单选 64 · 多选 68 · 材料分析 20）均经 42 页扫描原图逐页视觉校对，并完成 HTML 往返逐字核验与 PDF 全文核验。
 
 | 套卷 | 排版 PDF | 网页 HTML | 题目 Markdown | 校对记录 |
 | :---: | :--- | :--- | :--- | :--- |
@@ -18,7 +27,7 @@
 
 ---
 
-## 构建脚本与校验记录
+## 三、构建脚本与校验记录
 
 - `scripts/build_html.py`：复刻 `x8/scripts/exam.css` 与 `tools/papers/exam.js`，从 `x4/md/` 生成独立 HTML 试卷并做逐题往返文本核验（结果见 [html-verification.json](scripts/html-verification.json)）。
 - `scripts/print-pdfs.cjs`：使用 Chromium（Playwright）按打印样式导出 A4 排版 PDF 到 `x4/pdf/`（结果见 [pdf-export.json](scripts/pdf-export.json)）。
