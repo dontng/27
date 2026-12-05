@@ -1,0 +1,54 @@
+{
+  "template": "x8/scripts/exam.css + tools/papers/exam.js",
+  "font_families_unchanged": true,
+  "ink": "#000",
+  "body_weight": 500,
+  "screen_body_px": 16,
+  "print_body_pt": 11,
+  "artificial_stroke": false,
+  "papers": [
+    {
+      "paper": 1,
+      "source_markdown_sha256": "d9461df0382e985cdd3849cbfa6edbf29795a9a0566eb2d9bdd9fd9e55c14caa",
+      "html_sha256": "aba1aca8bea1d64d2fe91f7ab4fe94bc8f0ea621789e47a577da1cde12fa3ce6",
+      "questions": 38,
+      "option_labels": 132,
+      "analysis_questions": 5,
+      "text_round_trip_exact": true,
+      "self_contained": true
+    },
+    {
+      "paper": 2,
+      "source_markdown_sha256": "d20a0014a63c14c5ac8a92ad419356af4a36f2db97273a7aabe7721a1a1f43d9",
+      "html_sha256": "d5274a8a8532a1a969e14dc80f056caba8e0e637a51cfdd99950a9886ac2e465",
+      "questions": 38,
+      "option_labels": 132,
+      "analysis_questions": 5,
+      "text_round_trip_exact": true,
+      "self_contained": true
+    },
+    {
+      "paper": 3,
+      "source_markdown_sha256": "811f6cd7d7754bc35496831dfd27665e9c885b7360bc6fb87bc84bceca9e9419",
+      "html_sha256": "1e990e64c27fc24c6377c54626c3d97716c4c9bd6cf4e968d740df88c1fed6ad",
+      "questions": 38,
+      "option_labels": 132,
+      "analysis_questions": 5,
+      "text_round_trip_exact": true,
+      "self_contained": true
+    },
+    {
+      "paper": 4,
+      "source_markdown_sha256": "a740c2df62c7ada2fb042b9a8ac1d2227659d760ae8a2deadc38ce7f0d02d036",
+      "html_sha256": "5a96c7b558eb994a0ee5ef6a98d02a27b8f3732a076d236365969982ed9347cd",
+      "questions": 38,
+      "option_labels": 132,
+      "analysis_questions": 5,
+      "text_round_trip_exact": true,
+      "self_contained": true
+    }
+  ],
+  "total_questions": 152,
+  "total_option_labels": 528,
+  "total_analysis_questions": 20
+}

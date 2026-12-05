@@ -1,0 +1,44 @@
+{
+  "generator": "x4/scripts/print-pdfs.cjs",
+  "browser": "157.0.8103.38",
+  "settings": {
+    "preferCSSPageSize": true,
+    "printBackground": true,
+    "displayHeaderFooter": false,
+    "scale": 1
+  },
+  "papers": [
+    {
+      "paper": 1,
+      "html": "x4/html/x4-01.html",
+      "html_sha256": "aba1aca8bea1d64d2fe91f7ab4fe94bc8f0ea621789e47a577da1cde12fa3ce6",
+      "pdf": "x4/pdf/x4-01.pdf",
+      "pdf_sha256": "b39cff012b1e0f758391bffe41727c22a97bd0c21e6b22a41103ef611887ffcf",
+      "pdf_bytes": 3008415
+    },
+    {
+      "paper": 2,
+      "html": "x4/html/x4-02.html",
+      "html_sha256": "d5274a8a8532a1a969e14dc80f056caba8e0e637a51cfdd99950a9886ac2e465",
+      "pdf": "x4/pdf/x4-02.pdf",
+      "pdf_sha256": "c18a8f8b10b4beb168b6f66b88da69f4cf3f2cd610df9eb5fa4e08310dd00ec1",
+      "pdf_bytes": 3153086
+    },
+    {
+      "paper": 3,
+      "html": "x4/html/x4-03.html",
+      "html_sha256": "1e990e64c27fc24c6377c54626c3d97716c4c9bd6cf4e968d740df88c1fed6ad",
+      "pdf": "x4/pdf/x4-03.pdf",
+      "pdf_sha256": "2e988d02e2f747d1beb50eb5673e9b9d1262c534d5dcb3200d80762527f0c16a",
+      "pdf_bytes": 3485863
+    },
+    {
+      "paper": 4,
+      "html": "x4/html/x4-04.html",
+      "html_sha256": "5a96c7b558eb994a0ee5ef6a98d02a27b8f3732a076d236365969982ed9347cd",
+      "pdf": "x4/pdf/x4-04.pdf",
+      "pdf_sha256": "cb49907b4ecc210a26ac44ec7e0ab6c491c95c3180d69613a1d4ea88047fae81",
+      "pdf_bytes": 3228317
+    }
+  ]
+}
