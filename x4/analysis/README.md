@@ -1,9 +1,10 @@
 # 肖四分析题 · 考场终极实战手册（官方核心采分词 × 十页纸模板）
 
-[返回肖四总入口](../README.md) · [肖八分析题预热手册](../../x8/analysis/README.md) · [十页纸分析题前三页](../../x8/zhang/ten-pages/notes/06-analysis-first3pages.md) · [十页纸时政九面（上）](../../x8/zhang/ten-pages/notes/05-shizheng-9pages-1.md) · [十页纸时政九面（下）](../../x8/zhang/ten-pages/notes/07-shizheng-9pages-2.md)
+[返回肖四总入口](../README.md) · [**🚀 附录一极速过目版与语音口播稿（fast/）**](fast/README.md) · [**极速版 HTML**](../html/fast-analysis.html) · [**极速版 PDF**](../pdf/fast-analysis.pdf) · [原书附录一提纲 HTML](../html/appendix-1-outline.html)
 
-> **本目录定位**：延续 `x8/analysis/` 已经玩熟的**「抄材料三刀法 + 张修齐《十页纸》万能骨架」**，全面接入**《2027 肖秀荣考研政治终极预测 4 套卷》官方参考答案（逐页扫描图视觉校对版）**。
-> 肖四共 4 套 20 题（40 小问），**全部 40 问均已满配深度拆解**：每题附折叠原卷材料、视觉校对官方参考答案、肖四必背硬词与十页纸联动、2 组原卷句→答题腔改写对照，以及 **带模块标注的考场范文**。
+> **两套定位分工（同在 `x4/analysis/` 下维护迭代）**：
+> - **🚀 考前极速背诵与听背主力 → [`fast/`](fast/README.md)**（[同款样式 HTML](../html/fast-analysis.html) · [A4 PDF](../pdf/fast-analysis.pdf)）：以双轮校对后的《附录一》为绝对骨架，砍掉重复废话，40 问每问一页卡（一句话口诀 + 附录一原书硬词 + 揉材料 1 招 + 成品段 + 专供 ChatGPT Plus 朗读的语音口播稿，100% 覆盖附录一加粗词）。
+> - **📚 完整原卷材料与深度查证底库 → 下方 `q34.md` ~ `q38.md`**：保留不动，含折叠原卷材料、视觉校对官方完整长答案与 2 组材料改写对照，需要回查原文时随时翻阅。
 
 ---
 

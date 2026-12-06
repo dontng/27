@@ -1,0 +1,26 @@
+{
+  "generator": "x4/scripts/print_fast_pdf.py",
+  "browser": "158.0.8127.36",
+  "settings": {
+    "preferCSSPageSize": true,
+    "printBackground": true,
+    "displayHeaderFooter": false,
+    "scale": 1
+  },
+  "html": "x4/html/fast-analysis.html",
+  "html_sha256": "d34986bd789914b326100994828bd2dfec20d0f2be19046a87e5d58d05accff2",
+  "pdf": "x4/pdf/fast-analysis.pdf",
+  "pdf_sha256": "9940a7164c14ca1f727569c38d0f6f63e15882eff33cd0ae038da9184b7ab7d0",
+  "pdf_bytes": 3524236,
+  "pdf_pages": 48,
+  "essays_verified_in_pdf": 40,
+  "responsive_checks": {
+    "390": {
+      "horizontal_overflow": false
+    },
+    "1280": {
+      "horizontal_overflow": false
+    }
+  },
+  "page_errors": 0
+}

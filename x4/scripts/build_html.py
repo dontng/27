@@ -241,6 +241,7 @@ def build(check_pdf_links=False):
     appendix_cards = (
         '<a href="appendix-1-outline.html"><strong>附录一 · 分析题背诵提纲</strong><small>34—38题 × 4套 · 20题40问</small></a>'
         '<a href="appendix-2-shizheng.html"><strong>附录二 · 时政补漏加练包</strong><small>17题 + 2篇补漏 + 答案简析</small></a>'
+        '<a href="fast-analysis.html"><strong>分析题极速过目 + 口播稿</strong><small>40问口诀 · 附录一硬词 · 喂ChatGPT朗读</small></a>'
     )
     (OUT / 'index.html').write_text(
         shell(
@@ -248,8 +249,8 @@ def build(check_pdf_links=False):
             '<header><h1>2027考研政治终极预测4套卷</h1><p class="subtitle">思想政治理论 · 共 4 套 + 附录</p></header>'
             '<p>沿用肖八及真题考场版式，保留完整题目、材料与附录内容。选择一套开始作答，也可直接打印。</p>'
             f'<div class="years">{cards}</div>'
-            '<h2>配套附录</h2>'
-            f'<div class="years" style="grid-template-columns:repeat(2,minmax(0,1fr));margin-top:14px">{appendix_cards}</div>'
+            '<h2>配套附录与分析题极速版</h2>'
+            f'<div class="years" style="grid-template-columns:repeat(3,minmax(0,1fr));margin-top:14px">{appendix_cards}</div>'
             '<p class="screen-only"><a href="../../x8/html/index.html">肖八 HTML 试卷</a> · <a href="../../papers/html/index.html">历年真题</a></p>',
         )
     )

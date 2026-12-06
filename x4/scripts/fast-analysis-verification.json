@@ -1,0 +1,50 @@
+{
+  "template": "x8/scripts/exam.css",
+  "font_families_unchanged": true,
+  "ink": "#000",
+  "body_weight": 500,
+  "screen_body_px": 16,
+  "print_body_pt": 11,
+  "artificial_stroke": false,
+  "html": "x4/html/fast-analysis.html",
+  "html_sha256": "d34986bd789914b326100994828bd2dfec20d0f2be19046a87e5d58d05accff2",
+  "subquestions": 40,
+  "appendix_bold_phrases_verified": 313,
+  "tts_symbol_noise_issues": 0,
+  "text_round_trip_exact": true,
+  "self_contained": true,
+  "source_markdowns": {
+    "x4/analysis/fast/q34-fast.md": "095f82092fc73f3852086eb3585c81a485f5ccac0386baa01de2444824379d2c",
+    "x4/analysis/fast/q35-fast.md": "e592a3fd2bef711a0d00abc963af06cb4157a0680e3c78c7045a454284236c8a",
+    "x4/analysis/fast/q36-fast.md": "94e8fed89f163359094e50fe1843711315b30587d4247fffe75a587d71e06870",
+    "x4/analysis/fast/q37-fast.md": "e3a7473be72a4914c97ce8b634936fde1196dcd25c775b2fa18ee8ffdaa4cebe",
+    "x4/analysis/fast/q38-fast.md": "5c05020fbffa95cbbc37adbae1e33b2d5fec0efa326c994f5e91e766f9939044"
+  },
+  "voice_scripts": {
+    "x4/analysis/fast/voice/q34-voice.txt": {
+      "sha256": "1fd487648beb9a7d3d2f8c42ce2ccd401ac960b4b7015ee2b0883f7612019cd5",
+      "chars": 2889,
+      "questions": 8
+    },
+    "x4/analysis/fast/voice/q35-voice.txt": {
+      "sha256": "5afad19fd12453ba1014b305b766f7aa06d9aa0b080a5fdfc2db968f96570c27",
+      "chars": 2895,
+      "questions": 8
+    },
+    "x4/analysis/fast/voice/q36-voice.txt": {
+      "sha256": "12f0418e6c029dd454e0fcd382d2ffa971e1f0662bd45eb6e49ac240cff33019",
+      "chars": 2943,
+      "questions": 8
+    },
+    "x4/analysis/fast/voice/q37-voice.txt": {
+      "sha256": "25a48c118865ff88a597467401f74f4baff4a096ea3be570cc753ca50f7c3586",
+      "chars": 2688,
+      "questions": 8
+    },
+    "x4/analysis/fast/voice/q38-voice.txt": {
+      "sha256": "10507c8a122991d113e237ebc4b88fa7816ec89aa00b001f0805d0456fe73495",
+      "chars": 3212,
+      "questions": 8
+    }
+  }
+}
