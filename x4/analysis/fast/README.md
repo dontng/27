@@ -1,6 +1,6 @@
 # 肖四分析题 · 附录一极速过目版与 ChatGPT 语音口播稿
 
-[返回肖四分析题总入口](../README.md) · [同款样式合集 HTML](../../html/fast-analysis.html) · [A4 排版 PDF](../../pdf/fast-analysis.pdf) · [原书附录一背诵提纲 HTML](../../html/appendix-1-outline.html)
+[返回肖四分析题总入口](../README.md) · [同款样式合集 HTML](../../html/fast-analysis.html) · [听背音频](audio/README.md) · [A4 排版 PDF](../../pdf/fast-analysis.pdf) · [原书附录一背诵提纲 HTML](../../html/appendix-1-outline.html)
 
 > **为什么单独建这一套？**  
 > 原有的 `q34.md` ~ `q38.md` 保留不动（继续作原卷材料、完整官方答案与深度改写查证库）；本目录以刚完成双轮视觉校对的[《附录一 · 分析题背诵提纲》](../../md/appendix-1-outline.md)为绝对骨架，砍掉重复表格与套话，把全 4 套 20 题 40 问压缩成**过目难忘的极速记忆卡 + 专供 ChatGPT Plus 朗读/语音的播客串讲稿**。
