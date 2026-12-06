@@ -1,0 +1,324 @@
+{
+  "model": "Kokoro v1.1-zh INT8",
+  "voice": "zf_001",
+  "speaker_id": 3,
+  "speed": 0.94,
+  "gap_seconds": 1.8,
+  "tracks": [
+    {
+      "file": "q34.mp3",
+      "source": "voice/q34-voice.txt",
+      "source_sha256": "1fd487648beb9a7d3d2f8c42ce2ccd401ac960b4b7015ee2b0883f7612019cd5",
+      "chapters": [
+        {
+          "title": "第1套 第1问",
+          "start_ms": 0,
+          "end_ms": 71776
+        },
+        {
+          "title": "第1套 第2问",
+          "start_ms": 73576,
+          "end_ms": 148526
+        },
+        {
+          "title": "第2套 第1问",
+          "start_ms": 150326,
+          "end_ms": 223019
+        },
+        {
+          "title": "第2套 第2问",
+          "start_ms": 224819,
+          "end_ms": 302468
+        },
+        {
+          "title": "第3套 第1问",
+          "start_ms": 304268,
+          "end_ms": 378303
+        },
+        {
+          "title": "第3套 第2问",
+          "start_ms": 380103,
+          "end_ms": 456504
+        },
+        {
+          "title": "第4套 第1问",
+          "start_ms": 458304,
+          "end_ms": 529903
+        },
+        {
+          "title": "第4套 第2问",
+          "start_ms": 531703,
+          "end_ms": 610057
+        }
+      ],
+      "audio_sha256": "1f5b21c06c7edbd4577b922162efab1ec7bf1cfd88c3822e260776af93f0c7fc"
+    },
+    {
+      "file": "q35.mp3",
+      "source": "voice/q35-voice.txt",
+      "source_sha256": "5afad19fd12453ba1014b305b766f7aa06d9aa0b080a5fdfc2db968f96570c27",
+      "chapters": [
+        {
+          "title": "第1套 第1问",
+          "start_ms": 0,
+          "end_ms": 84819
+        },
+        {
+          "title": "第1套 第2问",
+          "start_ms": 86619,
+          "end_ms": 152955
+        },
+        {
+          "title": "第2套 第1问",
+          "start_ms": 154755,
+          "end_ms": 243778
+        },
+        {
+          "title": "第2套 第2问",
+          "start_ms": 245578,
+          "end_ms": 316793
+        },
+        {
+          "title": "第3套 第1问",
+          "start_ms": 318593,
+          "end_ms": 384805
+        },
+        {
+          "title": "第3套 第2问",
+          "start_ms": 386605,
+          "end_ms": 449790
+        },
+        {
+          "title": "第4套 第1问",
+          "start_ms": 451590,
+          "end_ms": 513793
+        },
+        {
+          "title": "第4套 第2问",
+          "start_ms": 515593,
+          "end_ms": 597895
+        }
+      ],
+      "audio_sha256": "392d6bc5845306f7068f55df9046a24eec24fc22850ae7a2726536bb355c0410"
+    },
+    {
+      "file": "q36.mp3",
+      "source": "voice/q36-voice.txt",
+      "source_sha256": "12f0418e6c029dd454e0fcd382d2ffa971e1f0662bd45eb6e49ac240cff33019",
+      "chapters": [
+        {
+          "title": "第1套 第1问",
+          "start_ms": 0,
+          "end_ms": 62379
+        },
+        {
+          "title": "第1套 第2问",
+          "start_ms": 64179,
+          "end_ms": 162064
+        },
+        {
+          "title": "第2套 第1问",
+          "start_ms": 163864,
+          "end_ms": 249335
+        },
+        {
+          "title": "第2套 第2问",
+          "start_ms": 251135,
+          "end_ms": 322111
+        },
+        {
+          "title": "第3套 第1问",
+          "start_ms": 323911,
+          "end_ms": 395536
+        },
+        {
+          "title": "第3套 第2问",
+          "start_ms": 397336,
+          "end_ms": 477154
+        },
+        {
+          "title": "第4套 第1问",
+          "start_ms": 478954,
+          "end_ms": 546186
+        },
+        {
+          "title": "第4套 第2问",
+          "start_ms": 547986,
+          "end_ms": 610742
+        }
+      ],
+      "audio_sha256": "e09e7883523fe75a85cf8fde6bf18cc865edb0376d4ccea6106c641c304607ac"
+    },
+    {
+      "file": "q37.mp3",
+      "source": "voice/q37-voice.txt",
+      "source_sha256": "25a48c118865ff88a597467401f74f4baff4a096ea3be570cc753ca50f7c3586",
+      "chapters": [
+        {
+          "title": "第1套 第1问",
+          "start_ms": 0,
+          "end_ms": 76263
+        },
+        {
+          "title": "第1套 第2问",
+          "start_ms": 78063,
+          "end_ms": 136999
+        },
+        {
+          "title": "第2套 第1问",
+          "start_ms": 138799,
+          "end_ms": 204511
+        },
+        {
+          "title": "第2套 第2问",
+          "start_ms": 206311,
+          "end_ms": 272734
+        },
+        {
+          "title": "第3套 第1问",
+          "start_ms": 274534,
+          "end_ms": 347072
+        },
+        {
+          "title": "第3套 第2问",
+          "start_ms": 348872,
+          "end_ms": 422179
+        },
+        {
+          "title": "第4套 第1问",
+          "start_ms": 423979,
+          "end_ms": 486450
+        },
+        {
+          "title": "第4套 第2问",
+          "start_ms": 488250,
+          "end_ms": 559776
+        }
+      ],
+      "audio_sha256": "77f320c72f68e0d3632bb9ca00147ed3cb20072fa62c4cad3fdbb013da4dd64e"
+    },
+    {
+      "file": "q38.mp3",
+      "source": "voice/q38-voice.txt",
+      "source_sha256": "10507c8a122991d113e237ebc4b88fa7816ec89aa00b001f0805d0456fe73495",
+      "chapters": [
+        {
+          "title": "第1套 第1问",
+          "start_ms": 0,
+          "end_ms": 104857
+        },
+        {
+          "title": "第1套 第2问",
+          "start_ms": 106657,
+          "end_ms": 199942
+        },
+        {
+          "title": "第2套 第1问",
+          "start_ms": 201742,
+          "end_ms": 277896
+        },
+        {
+          "title": "第2套 第2问",
+          "start_ms": 279696,
+          "end_ms": 355743
+        },
+        {
+          "title": "第3套 第1问",
+          "start_ms": 357543,
+          "end_ms": 438192
+        },
+        {
+          "title": "第3套 第2问",
+          "start_ms": 439992,
+          "end_ms": 506070
+        },
+        {
+          "title": "第4套 第1问",
+          "start_ms": 507870,
+          "end_ms": 591411
+        },
+        {
+          "title": "第4套 第2问",
+          "start_ms": 593211,
+          "end_ms": 669244
+        }
+      ],
+      "audio_sha256": "57865512641128644f2823824e8035cf335423e3045429ce37b107656130e091"
+    }
+  ],
+  "verification": {
+    "method": "FFprobe/FFmpeg decoding and offline SenseVoice transcription comparison",
+    "tracks": [
+      {
+        "file": "q34.mp3",
+        "chapters_decoded": 8,
+        "transcript_similarity": [
+          0.922,
+          0.964,
+          0.943,
+          0.95,
+          0.972,
+          0.909,
+          0.967,
+          0.93
+        ]
+      },
+      {
+        "file": "q35.mp3",
+        "chapters_decoded": 8,
+        "transcript_similarity": [
+          0.948,
+          0.977,
+          0.934,
+          0.951,
+          0.955,
+          0.968,
+          0.951,
+          0.956
+        ]
+      },
+      {
+        "file": "q36.mp3",
+        "chapters_decoded": 8,
+        "transcript_similarity": [
+          0.964,
+          0.974,
+          0.944,
+          0.965,
+          0.955,
+          0.981,
+          0.971,
+          0.961
+        ]
+      },
+      {
+        "file": "q37.mp3",
+        "chapters_decoded": 8,
+        "transcript_similarity": [
+          0.958,
+          0.979,
+          0.946,
+          0.971,
+          0.94,
+          0.945,
+          0.956,
+          0.953
+        ]
+      },
+      {
+        "file": "q38.mp3",
+        "chapters_decoded": 8,
+        "transcript_similarity": [
+          0.95,
+          0.95,
+          0.926,
+          0.978,
+          0.975,
+          0.938,
+          0.944,
+          0.969
+        ]
+      }
+    ]
+  }
+}

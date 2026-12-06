@@ -33,6 +33,8 @@ def read_questions(path):
         old = "以十一届三中全会为标志开启改革开放，制定了“一个中心、两个基本点”的基本路线。"
         new = "十一届三中全会开启改革开放新时期，党的十三大完整概括了“一个中心、两个基本点”的基本路线。"
         questions[1] = questions[1].replace(old, new)
+    if path.name == "q38-voice.txt":
+        questions[0] = questions[0].replace("APEC", "亚太经合组织")
     return questions
 
 
