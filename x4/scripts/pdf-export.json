@@ -1,6 +1,6 @@
 {
   "generator": "x4/scripts/print-pdfs.cjs",
-  "browser": "157.0.8103.38",
+  "browser": "142.0.7444.175",
   "settings": {
     "preferCSSPageSize": true,
     "printBackground": true,
@@ -11,34 +11,34 @@
     {
       "paper": 1,
       "html": "x4/html/x4-01.html",
-      "html_sha256": "aba1aca8bea1d64d2fe91f7ab4fe94bc8f0ea621789e47a577da1cde12fa3ce6",
+      "html_sha256": "69dc561957e61efbc4a1bff810b9c5c4471427783841e07bf5f56e302299e634",
       "pdf": "x4/pdf/x4-01.pdf",
-      "pdf_sha256": "b39cff012b1e0f758391bffe41727c22a97bd0c21e6b22a41103ef611887ffcf",
-      "pdf_bytes": 3008415
+      "pdf_sha256": "21ee98a067163d8db1e1c5b3458de8bebfc7a5584ae9ef0dc96d8e260930f109",
+      "pdf_bytes": 3017633
     },
     {
       "paper": 2,
       "html": "x4/html/x4-02.html",
-      "html_sha256": "d5274a8a8532a1a969e14dc80f056caba8e0e637a51cfdd99950a9886ac2e465",
+      "html_sha256": "65c92efee45ab114fb0c69f96e262414e6fc971d835735a3e2fd3a98990ae0c9",
       "pdf": "x4/pdf/x4-02.pdf",
-      "pdf_sha256": "c18a8f8b10b4beb168b6f66b88da69f4cf3f2cd610df9eb5fa4e08310dd00ec1",
-      "pdf_bytes": 3153086
+      "pdf_sha256": "11a92856b4d0be25f3a4510a94136fe5afadd547fa68e7ef68f68941b375b6f3",
+      "pdf_bytes": 3225696
     },
     {
       "paper": 3,
       "html": "x4/html/x4-03.html",
-      "html_sha256": "1e990e64c27fc24c6377c54626c3d97716c4c9bd6cf4e968d740df88c1fed6ad",
+      "html_sha256": "62cd990c3d18ef6c6977c2e0eb44c1f8ad3c6822099adddd934c2b0c8e1ebea3",
       "pdf": "x4/pdf/x4-03.pdf",
-      "pdf_sha256": "2e988d02e2f747d1beb50eb5673e9b9d1262c534d5dcb3200d80762527f0c16a",
-      "pdf_bytes": 3485863
+      "pdf_sha256": "bf3b8d8419bb62ed1e93f40276fbafb20161853c60397d7b9d71dff942e281ed",
+      "pdf_bytes": 3496392
     },
     {
       "paper": 4,
       "html": "x4/html/x4-04.html",
-      "html_sha256": "5a96c7b558eb994a0ee5ef6a98d02a27b8f3732a076d236365969982ed9347cd",
+      "html_sha256": "e74aaa6afe62def4458eb980df325e14c00670f2a7311d571012b39d78a1ea22",
       "pdf": "x4/pdf/x4-04.pdf",
-      "pdf_sha256": "cb49907b4ecc210a26ac44ec7e0ab6c491c95c3180d69613a1d4ea88047fae81",
-      "pdf_bytes": 3228317
+      "pdf_sha256": "78ddf3f449d45ca510dd06cfb0cd16c004be2fcf64723b90f376ff61e75c3d46",
+      "pdf_bytes": 3242486
     }
   ]
 }

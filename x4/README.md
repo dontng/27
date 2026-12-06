@@ -8,7 +8,7 @@
 
 | 入口 | 用途与内容 |
 | :--- | :--- |
-| [**分析题终极实战手册（analysis/）**](analysis/README.md) | [**34 马原**](analysis/q34.md) · [**35 新思想**](analysis/q35.md) · [**36 史纲**](analysis/q36.md) · [**37 思法**](analysis/q37.md) · [**38 当代**](analysis/q38.md)（全 4 套 20 题 40 问满配拆解：官方视觉校对参考答案 + 十页纸模板 + 抠材料改写 + 250 字考场范文） |
+| [**分析题终极实战手册（analysis/）**](analysis/README.md) | [**34 马原**](analysis/q34.md) · [**35 新思想**](analysis/q35.md) · [**36 史纲**](analysis/q36.md) · [**37 思法**](analysis/q37.md) · [**38 当代**](analysis/q38.md)（全 4 套 20 题 40 问满配拆解：官方视觉校对参考答案 + 十页纸模板 + 抠材料改写 + 考场范文） |
 | [**网页交互试卷（html/）**](html/index.html) | 沿用肖八及真题考场版式，支持选项自适应分列、答题留白切换与打印 |
 | [**原版 PDF 归档（pdf/）**](pdf/) | [原版试题 PDF](pdf/2027肖秀荣《4套卷》-试题.pdf) · [原版答案解析 PDF](pdf/2027肖秀荣《4套卷》-答案解析.pdf) · [附录 PDF](pdf/附录.pdf) |
 
@@ -16,14 +16,14 @@
 
 ## 二、分套试卷、排版 PDF 与校对记录
 
-> 全部 4 套共 152 题（单选 64 · 多选 68 · 材料分析 20）均经 42 页扫描原图逐页视觉校对，并完成 HTML 往返逐字核验与 PDF 全文核验。
+> 全部 4 套共 152 题（单选 64 · 多选 68 · 材料分析 20）已对照 42 页扫描原卷复核，并完成 HTML 逐题文本比对与 PDF 全文核验。详见[第二轮校对记录](scripts/audit/round-2.md)。
 
 | 套卷 | 排版 PDF | 网页 HTML | 题目 Markdown | 校对记录 |
 | :---: | :--- | :--- | :--- | :--- |
-| 第 1 套 | [x4-01.pdf](pdf/x4-01.pdf)（10 页） | [x4-01.html](html/x4-01.html) | [x4-01.md](md/x4-01.md) | [x4-01-audit.md](scripts/audit/x4-01-audit.md) |
+| 第 1 套 | [x4-01.pdf](pdf/x4-01.pdf)（11 页） | [x4-01.html](html/x4-01.html) | [x4-01.md](md/x4-01.md) | [x4-01-audit.md](scripts/audit/x4-01-audit.md) |
 | 第 2 套 | [x4-02.pdf](pdf/x4-02.pdf)（10 页） | [x4-02.html](html/x4-02.html) | [x4-02.md](md/x4-02.md) | [x4-02-audit.md](scripts/audit/x4-02-audit.md) |
 | 第 3 套 | [x4-03.pdf](pdf/x4-03.pdf)（11 页） | [x4-03.html](html/x4-03.html) | [x4-03.md](md/x4-03.md) | [x4-03-audit.md](scripts/audit/x4-03-audit.md) |
-| 第 4 套 | [x4-04.pdf](pdf/x4-04.pdf)（11 页） | [x4-04.html](html/x4-04.html) | [x4-04.md](md/x4-04.md) | [x4-04-audit.md](scripts/audit/x4-04-audit.md) |
+| 第 4 套 | [x4-04.pdf](pdf/x4-04.pdf)（12 页） | [x4-04.html](html/x4-04.html) | [x4-04.md](md/x4-04.md) | [x4-04-audit.md](scripts/audit/x4-04-audit.md) |
 
 ---
 

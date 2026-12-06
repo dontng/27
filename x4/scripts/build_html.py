@@ -10,8 +10,25 @@ from bs4 import BeautifulSoup
 ROOT = Path(__file__).resolve().parents[2]
 X4 = ROOT / 'x4'
 OUT = X4 / 'html'
-CSS = (ROOT / 'x8/scripts/exam.css').read_text()
-JS = (ROOT / 'tools/papers/exam.js').read_text()
+CSS = (ROOT / 'x8/scripts/exam.css').read_text() + '''
+@media screen {
+  html { scroll-padding-top: var(--x4-appbar-height, 0px); }
+}
+@media print {
+  .question { break-inside: avoid; }
+}
+'''
+JS = (ROOT / 'tools/papers/exam.js').read_text() + '''
+const x4Appbar = document.querySelector('.appbar');
+if (x4Appbar) {
+  const fitAnchorOffset = () => {
+    const offset = x4Appbar.getBoundingClientRect().height + 8;
+    document.documentElement.style.setProperty('--x4-appbar-height', offset + 'px');
+  };
+  fitAnchorOffset();
+  new ResizeObserver(fitAnchorOffset).observe(x4Appbar);
+}
+'''
 
 
 def E(s):
@@ -19,7 +36,7 @@ def E(s):
 
 
 def norm(s):
-    return re.sub(r'\s+', '', s)
+    return ' '.join(s.split())
 
 
 def clean_blockquote_material(raw):
@@ -63,7 +80,7 @@ def parse(paper):
             q['material'] = clean_blockquote_material(mat_raw)
             asks_raw = rest[ask_hdr.end():].strip()
             asks = list(re.finditer(r'(?m)^\*\*（(\d+)）\*\*\s+', asks_raw))
-            assert len(asks) >= 1, (paper, number, len(asks))
+            assert [a[1] for a in asks] == ['1', '2'], (paper, number, [a[1] for a in asks])
             q['asks'] = [
                 f"（{a[1]}） {asks_raw[a.end():asks[i + 1].start() if i + 1 < len(asks) else len(asks_raw)].strip()}"
                 for i, a in enumerate(asks)
@@ -103,12 +120,12 @@ def paragraphs(text):
         if label:
             out.append('<p class="material-label source-copy">材料 ' + label[1] + '</p>')
             continue
-        parts = re.split(r'(?=摘编自|摘自)', block)
-        for part in parts:
-            if not part:
-                continue
-            klass = 'source-line source-copy' if re.match(r'摘编自|摘自', part) else 'source-copy'
-            out.append('<p class="' + klass + '">' + E(part) + '</p>')
+        subheading = re.fullmatch(r'\*\*(.+)\*\*', block)
+        if subheading:
+            out.append('<p class="material-label source-copy">' + E(subheading[1]) + '</p>')
+            continue
+        klass = 'source-line source-copy' if re.match(r'摘编自|摘自', block) else 'source-copy'
+        out.append('<p class="' + klass + '">' + E(block) + '</p>')
     return ''.join(out)
 
 
@@ -141,7 +158,9 @@ def article(q, paper):
 
 
 def canonical(q):
-    return norm(re.sub(r'(?m)^###\s*', '', q['body']))
+    body = re.sub(r'(?m)^###\s*', '', q['body'])
+    body = re.sub(r'(?m)^\*\*(.+)\*\*$', r'\1', body)
+    return norm(body)
 
 
 def verify(paper, qs, check_pdf_links=False):
@@ -151,7 +170,7 @@ def verify(paper, qs, check_pdf_links=False):
     assert [a['id'] for a in articles] == [f'q{n}' for n in range(1, 39)]
     assert len(s.select('.options li')) == 132 and len(s.select('.analysis')) == 5
     for q, a in zip(qs, articles):
-        actual = norm(''.join(t.get_text() for t in a.select('.source-copy')))
+        actual = norm(' '.join(t.get_text() for t in a.select('.source-copy')))
         assert actual == canonical(q), (paper, q['number'], 'text changed during typesetting')
     assert not s.select('script[src],link[rel="stylesheet"]')
     for a in s.select('a[href]'):
