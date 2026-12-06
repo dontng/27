@@ -1,0 +1,48 @@
+{
+  "generator": "x4/scripts/print_appendix_pdfs.py",
+  "browser": "158.0.8127.36",
+  "settings": {
+    "preferCSSPageSize": true,
+    "printBackground": true,
+    "displayHeaderFooter": false,
+    "scale": 1
+  },
+  "documents": [
+    {
+      "name": "appendix-1-outline",
+      "html": "x4/html/appendix-1-outline.html",
+      "html_sha256": "0891423c6b1a10c9da3c0ea5b469a946118078b581df13061c8784c9b8611b5e",
+      "pdf": "x4/pdf/appendix-1-outline.pdf",
+      "pdf_sha256": "6b45b78ef3c9690f840ff5cd20e2afc717aa841adbb8d45f4be4ca4d15d92621",
+      "pdf_bytes": 1840885,
+      "pdf_pages": 13,
+      "responsive_checks": {
+        "390": {
+          "horizontal_overflow": false
+        },
+        "1280": {
+          "horizontal_overflow": false
+        }
+      },
+      "page_errors": 0
+    },
+    {
+      "name": "appendix-2-shizheng",
+      "html": "x4/html/appendix-2-shizheng.html",
+      "html_sha256": "a45469d9d2527f62d50582269ad29bde0bd6ef11754159d88d6cfdf40f60123e",
+      "pdf": "x4/pdf/appendix-2-shizheng.pdf",
+      "pdf_sha256": "26373e7fb81d61f69728d5cd28c7d6fd6a1aa77be748047c7da26fec1a3f85ab",
+      "pdf_bytes": 964248,
+      "pdf_pages": 5,
+      "responsive_checks": {
+        "390": {
+          "horizontal_overflow": false
+        },
+        "1280": {
+          "horizontal_overflow": false
+        }
+      },
+      "page_errors": 0
+    }
+  ]
+}

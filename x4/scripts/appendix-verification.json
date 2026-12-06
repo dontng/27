@@ -1,0 +1,42 @@
+{
+  "source_pdf": "x4/pdf/附录.pdf",
+  "source_pdf_sha256": "92968ba346b4eb83d0f3982e2bb78d24a705ebc9fd7ed282c0fc08513159e2b3",
+  "template": "x8/scripts/exam.css + tools/papers/exam.js",
+  "font_families_unchanged": true,
+  "ink": "#000",
+  "body_weight": 500,
+  "screen_body_px": 16,
+  "print_body_pt": 11,
+  "artificial_stroke": false,
+  "documents": [
+    {
+      "name": "appendix-1-outline",
+      "source_markdown": "x4/md/appendix-1-outline.md",
+      "source_markdown_sha256": "75e4b2ffabc134bdd4395433fdf3c0ed2cb8731e60d290453a0ac45f6297b911",
+      "html": "x4/html/appendix-1-outline.html",
+      "html_sha256": "0891423c6b1a10c9da3c0ea5b469a946118078b581df13061c8784c9b8611b5e",
+      "cards": 20,
+      "subquestions": 40,
+      "points": 105,
+      "bold_keywords": 342,
+      "text_round_trip_exact": true,
+      "self_contained": true
+    },
+    {
+      "name": "appendix-2-shizheng",
+      "source_markdown": "x4/md/appendix-2-shizheng.md",
+      "source_markdown_sha256": "1b46a498acc55f255b4286d4e6ed378eca63685ac8985cc958ab9f14c584953d",
+      "html": "x4/html/appendix-2-shizheng.html",
+      "html_sha256": "a45469d9d2527f62d50582269ad29bde0bd6ef11754159d88d6cfdf40f60123e",
+      "questions": 17,
+      "single_choice": 7,
+      "multi_choice": 10,
+      "option_labels": 68,
+      "callout_boxes": 2,
+      "answers": 17,
+      "brief_analyses": 3,
+      "text_round_trip_exact": true,
+      "self_contained": true
+    }
+  ]
+}

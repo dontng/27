@@ -12,5 +12,9 @@
 - [第 2 套 PDF](../pdf/x4-02.pdf) · [HTML](x4-02.html)
 - [第 3 套 PDF](../pdf/x4-03.pdf) · [HTML](x4-03.html)
 - [第 4 套 PDF](../pdf/x4-04.pdf) · [HTML](x4-04.html)
+- [附录一 · 分析题背诵提纲 PDF](../pdf/appendix-1-outline.pdf) · [HTML](appendix-1-outline.html)
+- [附录二 · 时政补漏加练包 PDF](../pdf/appendix-2-shizheng.pdf) · [HTML](appendix-2-shizheng.html)
 
-导出命令：`PLAYWRIGHT_CHROMIUM_EXECUTABLE_PATH=/usr/bin/google-chrome node x4/scripts/print-pdfs.cjs`。导出哈希与参数记录见 [scripts/pdf-export.json](../scripts/pdf-export.json)。
+试卷导出命令：`PLAYWRIGHT_CHROMIUM_EXECUTABLE_PATH=/usr/bin/google-chrome node x4/scripts/print-pdfs.cjs`（记录见 [scripts/pdf-export.json](../scripts/pdf-export.json)）。
+
+附录生成与导出命令：`python3 x4/scripts/build_appendix.py` 与 `python3 x4/scripts/print_appendix_pdfs.py`（核验与导出记录见 [scripts/appendix-verification.json](../scripts/appendix-verification.json)、[scripts/appendix-pdf-export.json](../scripts/appendix-pdf-export.json)）。
