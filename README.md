@@ -18,7 +18,7 @@
 | **Day 3** | [第 3 套 v4](x8/guide/x8-03-v4.md) | `Q21(多B)` `Q23(多B)` `Q26(多A)` `Q28(多C)` `Q31(多D)` | `Q5` `Q6` `Q11` `Q12` |
 | **Day 4** | [第 4 套 v4](x8/guide/x8-04-v4.md) | `Q19(多B)` `Q21(多C)` `Q27(多D)` `Q31(多A)` `Q32(多D)` | `Q12` `Q13` |
 
-- **肖八第 5～8 套**：**不做整卷**；上班摸鱼只翻张修齐笔记顶部标出的“三星超重点”（[05](x8/zhang/notes/x8-05.md) · [06](x8/zhang/notes/x8-06.md) · [07](x8/zhang/notes/x8-07.md) · [08](x8/zhang/notes/x8-08.md)），外加 [考前抢分底牌](x8/guide/must-grab-cheatsheet.md) 与《十页纸》时政红标（[05](x8/zhang/ten-pages/notes/05-shizheng-9pages-1.md) · [07](x8/zhang/ten-pages/notes/07-shizheng-9pages-2.md)）。
+- **肖八第 5～8 套**：**不做整卷**；上班摸鱼只翻张修齐笔记顶部标出的“三星超重点”（[05](x8/zhang/notes/x8-05.md) · [06](x8/zhang/notes/x8-06.md) · [07](x8/zhang/notes/x8-07.md) · [08](x8/zhang/notes/x8-08.md)），外加 [考前抢分底牌](x8/guide/must-grab-cheatsheet.md) 与《十页纸》时政红标（[05](ten-pages/notes/05-shizheng-9pages-1.md) · [07](ten-pages/notes/07-shizheng-9pages-2.md)）。
 - **整卷刷题留给**：即将上市的 **肖四 4 套选择题** + 考前用 [2024—2026 真题](papers/README.md) 校准手感（真题马原偏哲学深度阅读、多选以大是非硬伤为主、极少文字暗箭）。
 
 ### 2. 分析题：「十页纸 × 肖四」互补分工，肖四上市前先结账 2 道大题
@@ -38,7 +38,8 @@
 
 - **肖四总入口**：[四套试卷与分析题手册](x4/README.md)（选择题做整套，35、36、38 先看前两套）。
 - **肖八总入口**：[x8/README.md](x8/README.md)（[分析题预热 x8/analysis/](x8/analysis/README.md) · [选择题底牌与 v4](x8/guide/README.md) · [实刷记录](x8/records/README.md)）
-- **张修齐冲刺课**：[x8/zhang/README.md](x8/zhang/README.md)（[肖八 8 套精讲](x8/zhang/README.md) · [**冲刺十页纸 6 讲精讲+注解**](x8/zhang/ten-pages/README.md)）
+- **张修齐肖八精讲**：[肖八 8 套精讲](x8/zhang/README.md)
+- **张修齐冲刺十页纸**：[8 讲原件与 6 讲精讲笔记](ten-pages/README.md)
 - **选择题 5 秒速查武器库（[tips/](tips/README.md)）**：[马原秒判与避坑](tips/mayuan-traps.md) · [史纲时间线与会议](tips/shigang-timeline.md) · [思法 5 分与新思想定性](tips/sifa-and-maote.md)（已从 20 讲榨干重构为 3 张极简表）
 
 ---

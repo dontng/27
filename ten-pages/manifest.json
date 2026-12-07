@@ -1,9 +1,20 @@
 {
   "schema_version": 1,
-  "extractor": "x8/scripts/extract_ten_pages.py",
-  "source_dir": "x8/zhang/ten-pages/sources",
-  "count": 6,
+  "extractor": "ten-pages/scripts/extract_ten_pages.py",
+  "source_dir": "ten-pages/sources",
+  "count": 8,
   "files": [
+    {
+      "lecture": "01",
+      "source_file": "sources/01-十页纸-分析题开班课-新增一面讲解.docx",
+      "original_filename": "01.【十页纸】分析题开班课-新增一面讲解(bed8)「公众号：猴子考研」免费分享.docx",
+      "note_file": null,
+      "sha256": "9b64d09d328bea73abb53f49e6bcee2cf6d6fc59ae50d54b833ee94479c3dbbd",
+      "bytes": 52277,
+      "raw_paragraphs": 798,
+      "extracted_lines": 798,
+      "chars": 34969
+    },
     {
       "lecture": "02",
       "source_file": "sources/02-马政经版块精讲.docx",
@@ -69,6 +80,17 @@
       "raw_paragraphs": 806,
       "extracted_lines": 806,
       "chars": 33305
+    },
+    {
+      "lecture": "08",
+      "source_file": "sources/08-十页纸-分析题中四页.docx",
+      "original_filename": "08.【十页纸】分析题【中四页】「公众号：猴子考研」免费分享.docx",
+      "note_file": null,
+      "sha256": "4c2df0721433900193dd5c60397a0958703379c982eb7c49edbefb065dd4e80a",
+      "bytes": 71160,
+      "raw_paragraphs": 1213,
+      "extracted_lines": 1213,
+      "chars": 53471
     }
   ]
 }

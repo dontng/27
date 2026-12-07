@@ -1,6 +1,6 @@
 # 肖八（x8/）总入口
 
-[返回仓库总入口](../README.md) · [**张修齐《冲刺十页纸》**](zhang/ten-pages/README.md) · [历年真题（papers/）](../papers/README.md)
+[返回仓库总入口](../README.md) · [**张修齐《冲刺十页纸》**](../ten-pages/README.md) · [历年真题（papers/）](../papers/README.md)
 
 ---
 
@@ -40,6 +40,5 @@
 
 - 全部 OCR 校订、HTML/PDF 排版导出、逐字稿提取与校验脚本均存放于 `scripts/`：
   - `scripts/extract_zhang.py`：解析 `x8/zhang/sources/` 全部 8 份肖八逐字稿并更新 `x8/zhang/manifest.json`。
-  - `scripts/extract_ten_pages.py`：解析 `x8/zhang/ten-pages/sources/` 全部 6 份十页纸逐字稿并更新 `x8/zhang/ten-pages/manifest.json`。
   - `scripts/build_html.py` / `scripts/export_pdf.py`：生成试卷 HTML 与 PDF。
 - 校订与版式复核记录：[第二轮复核报告](scripts/audit/round2.md) · [HTML 版式复核](scripts/html-layout-review.md)。

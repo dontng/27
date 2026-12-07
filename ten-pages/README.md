@@ -1,8 +1,8 @@
 # 张修齐《冲刺十页纸》课程精讲与深度注解
 
-[返回 zhang 总目录](../README.md) · [返回肖八总入口](../../README.md) · [考前抢分底牌](../../guide/must-grab-cheatsheet.md) · [第 34 题马原预热手册](../../analysis/q34.md)
+[返回项目 27](../README.md) · [张修齐肖八精讲](../x8/zhang/README.md) · [返回肖八总入口](../x8/README.md) · [考前抢分底牌](../x8/guide/must-grab-cheatsheet.md) · [第 34 题马原预热手册](../x8/analysis/q34.md)
 
-本目录独立存放张修齐《冲刺十页纸》系列 6 讲课程的原始 Word 逐字稿（原件已去除公众号水印名并归档于 [`sources/`](sources/)，总计约 **21.4 万字**）以及面向“**不听视频、直接吃透考点**”场景重构的精讲与深度注解笔记 [`notes/`](notes/)。
+张修齐《冲刺十页纸》系列 8 讲的 Word 逐字稿归档于 [`sources/`](sources/)。第 02 至 07 讲配有精讲与深度注解笔记，见 [`notes/`](notes/)。
 
 > **整理与注解原则**
 > 1. **原课内容零遗漏**：完整通读全部 6 份逐字稿，剔除直播闲聊、弹幕互动、广告与重复口水话，修正所有语音识别同音错别字与专有名词，完整保留张修齐的全部正确考点、口诀、分级与真题解析。
@@ -30,7 +30,7 @@
 | 第 07 讲 | [07-shizheng-9pages-2.md](notes/07-shizheng-9pages-2.md) | [07-十页纸-时政重点九面-2.docx](sources/07-十页纸-时政重点九面-2.docx) | 33,305 | 各科考前高危缩圈 + 神舟/火箭/年度三大法/APEC/上合/周年纪念全景映射 + 2010—2025 历年时政真题六大排错基因库 |
 
 ### 模块 C：【十页纸】分析题前三页（第 34 题马原考场落地手册）
-> 与 [`x8/analysis/q34.md`](../../analysis/q34.md) 互补使用：本讲聚焦张修齐的两大万能公式、前三页核心原理串烧与 17 年真题复盘，并补齐“材料触发雷达 + 一材多用微调术 + 高密度采分骨架句”。
+> 与 [`x8/analysis/q34.md`](../x8/analysis/q34.md) 互补使用：本讲聚焦张修齐的两大万能公式、前三页核心原理串烧与 17 年真题复盘，并补齐“材料触发雷达 + 一材多用微调术 + 高密度采分骨架句”。
 
 | 讲次 | 精讲与深度注解笔记 | 对应原件 | 原稿字数 | 核心内容与注解亮点 |
 | :---: | :--- | :--- | :---: | :--- |
@@ -38,7 +38,12 @@
 
 ---
 
-## 二、没时间听课的推荐阅读顺序
+## 二、补充课程原件
+
+- [第 01 讲：分析题开班课（新增一面讲解）](sources/01-十页纸-分析题开班课-新增一面讲解.docx)
+- [第 08 讲：分析题中四页](sources/08-十页纸-分析题中四页.docx)
+
+## 三、没时间听课的推荐阅读顺序
 
 1. **冲刺抢分优先（1～2 小时速通）**：先看 **[05-shizheng-9pages-1.md](notes/05-shizheng-9pages-1.md)** 与 **[07-shizheng-9pages-2.md](notes/07-shizheng-9pages-2.md)** 中的 `🔴 必背顶层定性`、防串味总表与六大排错基因库——直接覆盖当年单选 7—9、15—16 与多选核心得分面。
 2. **分析题保底（40 分钟建立骨架）**：精读 **[06-analysis-first3pages.md](notes/06-analysis-first3pages.md)** 的两大万能公式、前三页高密度采分骨架句与触发词映射表。
@@ -46,12 +51,12 @@
 
 ---
 
-## 三、提取脚本与校验清单
+## 四、提取脚本与校验清单
 
-- 脚本：[`x8/scripts/extract_ten_pages.py`](../../scripts/extract_ten_pages.py)（直接解析 `sources/*.docx` 的 OOXML `word/document.xml`）。
-- 校验清单：[`manifest.json`](manifest.json)（记录全部 6 份原件的重命名前后文件名、字节数、字符数与 SHA256 哈希）。
-- 重建本地纯文本缓存（已在 `.gitignore` 中忽略 `x8/zhang/ten-pages/_raw/`）：
+- 脚本：[`ten-pages/scripts/extract_ten_pages.py`](scripts/extract_ten_pages.py)（直接解析 `sources/*.docx` 的 OOXML `word/document.xml`）。
+- 校验清单：[`manifest.json`](manifest.json)（记录全部 8 份原件的重命名前后文件名、字节数、字符数与 SHA256 哈希）。
+- 重建本地纯文本缓存（已在 `.gitignore` 中忽略 `ten-pages/_raw/`）：
 
 ```bash
-python3 x8/scripts/extract_ten_pages.py
+python3 ten-pages/scripts/extract_ten_pages.py
 ```

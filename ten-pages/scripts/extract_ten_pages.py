@@ -1,9 +1,9 @@
 #!/usr/bin/env python3
-"""Extract plain text and manifest metadata from x8/zhang/ten-pages/sources/*.docx.
+"""Extract plain text and manifest metadata from ten-pages/sources/*.docx.
 
 Reads Word 2007+ OOXML word/document.xml, computes SHA256 checksums, writes
-x8/zhang/ten-pages/manifest.json, and outputs plain UTF-8 .txt files into
-x8/zhang/ten-pages/_raw/ (gitignored) for downstream note generation.
+ten-pages/manifest.json, and outputs plain UTF-8 .txt files into
+ten-pages/_raw/ (gitignored) for downstream note generation.
 """
 
 from __future__ import annotations
@@ -19,12 +19,14 @@ from pathlib import Path
 NS = {"w": "http://schemas.openxmlformats.org/wordprocessingml/2006/main"}
 
 ORIGINAL_NAMES = {
+    "01": "01.【十页纸】分析题开班课-新增一面讲解(bed8)「公众号：猴子考研」免费分享.docx",
     "02": "02.马政经版块精讲「公众号：猴子考研」免费分享.docx",
     "03": "03.政经真题全解析「公众号：猴子考研」免费分享.docx",
     "04": "04.政经真题全解析-2「公众号：猴子考研」免费分享.docx",
     "05": "05.【十页纸】时政重点九面-1「公众号：猴子考研」免费分享.docx",
     "06": "06.【十页纸】分析题【前三页】「公众号：猴子考研」免费分享.docx",
     "07": "07.【十页纸】时政重点九面-2「公众号：猴子考研」免费分享.docx",
+    "08": "08.【十页纸】分析题【中四页】「公众号：猴子考研」免费分享.docx",
 }
 
 NOTE_SLUGS = {
@@ -82,19 +84,19 @@ def main() -> None:
     parser.add_argument(
         "--sources-dir",
         type=Path,
-        default=Path("x8/zhang/ten-pages/sources"),
+        default=Path("ten-pages/sources"),
         help="Directory containing source .docx files",
     )
     parser.add_argument(
         "--out-dir",
         type=Path,
-        default=Path("x8/zhang/ten-pages/_raw"),
+        default=Path("ten-pages/_raw"),
         help="Directory to write extracted UTF-8 .txt files",
     )
     parser.add_argument(
         "--manifest",
         type=Path,
-        default=Path("x8/zhang/ten-pages/manifest.json"),
+        default=Path("ten-pages/manifest.json"),
         help="Path to write manifest JSON",
     )
     args = parser.parse_args()
@@ -118,12 +120,14 @@ def main() -> None:
         text = "\n".join(lines) + "\n"
         out_path = args.out_dir / f"{lec_id}.txt"
         out_path.write_text(text, encoding="utf-8")
+        note_name = NOTE_SLUGS.get(lec_id, f"{lec_id}.md")
+        note = args.manifest.parent / "notes" / note_name
         entries.append(
             {
                 "lecture": lec_id,
                 "source_file": f"sources/{src.name}",
                 "original_filename": ORIGINAL_NAMES.get(lec_id, src.name),
-                "note_file": f"notes/{NOTE_SLUGS.get(lec_id, lec_id + '.md')}",
+                "note_file": f"notes/{note_name}" if note.is_file() else None,
                 "sha256": sha256_file(src),
                 "bytes": src.stat().st_size,
                 "raw_paragraphs": len(raw_paras),
@@ -135,7 +139,7 @@ def main() -> None:
     entries.sort(key=lambda x: x["lecture"])
     manifest = {
         "schema_version": 1,
-        "extractor": "x8/scripts/extract_ten_pages.py",
+        "extractor": "ten-pages/scripts/extract_ten_pages.py",
         "source_dir": str(args.sources_dir),
         "count": len(entries),
         "files": entries,

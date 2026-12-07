@@ -1,6 +1,6 @@
 # 肖八分析题 · 零基础套模板预热手册（肖四前的实战练兵场）
 
-[返回肖八总入口](../README.md) · [十页纸分析题前三页](../zhang/ten-pages/notes/06-analysis-first3pages.md) · [十页纸时政九面（上）](../zhang/ten-pages/notes/05-shizheng-9pages-1.md) · [十页纸时政九面（下）](../zhang/ten-pages/notes/07-shizheng-9pages-2.md)
+[返回肖八总入口](../README.md) · [十页纸分析题前三页](../../ten-pages/notes/06-analysis-first3pages.md) · [十页纸时政九面（上）](../../ten-pages/notes/05-shizheng-9pages-1.md) · [十页纸时政九面（下）](../../ten-pages/notes/07-shizheng-9pages-2.md)
 
 > **本目录唯一目的**：现在先别管肖四还没出，也别假设自己“已经背熟了”。现状就是**脑子空白、不知道怎么下笔、连怎么抄材料凑字数都不会**。
 > 本目录直接拿**张修齐《十页纸》的模板和结论**，去实战试答肖八 5 个题位（34～38 题）——**手把手拆给你看：从材料里抠哪句、改哪 3 个字、怎么粘到模板里，拼出一篇 220～260 字、像模像样的考场答卷。** 等肖四一到，你只需要往这套已经玩熟的动作里换新语料就行。
