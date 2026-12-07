@@ -1,9 +1,9 @@
 # 肖四分析题 · 考场终极实战手册（官方核心采分词 × 十页纸模板）
 
-[返回肖四总入口](../README.md) · [**🚀 附录一极速过目版与语音口播稿（fast/）**](fast/README.md) · [**极速版 HTML**](../html/fast-analysis.html) · [**极速版 PDF**](../pdf/fast-analysis.pdf) · [原书附录一提纲 HTML](../html/appendix-1-outline.html)
+[返回肖四总入口](../README.md) · [**🎧 20 首随身听 MP3（播放器）**](../html/fast-audio.html) · [**🚀 附录一极速过目版（fast/）**](fast/README.md) · [**极速版 HTML**](../html/fast-analysis.html) · [**极速版 PDF**](../pdf/fast-analysis.pdf) · [原书附录一提纲 HTML](../html/appendix-1-outline.html)
 
 > **两套定位分工（同在 `x4/analysis/` 下维护迭代）**：
-> - **🚀 考前极速背诵与听背主力 → [`fast/`](fast/README.md)**（[同款样式 HTML](../html/fast-analysis.html) · [A4 PDF](../pdf/fast-analysis.pdf)）：以双轮校对后的《附录一》为绝对骨架，砍掉重复废话，40 问每问一页卡（一句话口诀 + 附录一原书硬词 + 揉材料 1 招 + 成品段 + 专供 ChatGPT Plus 朗读的语音口播稿，100% 覆盖附录一加粗词）。
+> - **🚀 考前极速背诵与随身听主力 → [`fast/`](fast/README.md)**（[🎧 20 首 MP3 播放器](../html/fast-audio.html) · [同款样式 HTML](../html/fast-analysis.html) · [A4 PDF](../pdf/fast-analysis.pdf)）：以双轮校对后的《附录一》为绝对骨架，砍掉重复废话，40 问每问一页卡，并按卷一至卷四顺序切分为 **20 首独立 MP3**（一道大题一首，适合工作时单曲循环磨耳朵）。
 > - **📚 完整原卷材料与深度查证底库 → 下方 `q34.md` ~ `q38.md`**：保留不动，含折叠原卷材料、视觉校对官方完整长答案与 2 组材料改写对照，需要回查原文时随时翻阅。
 
 ---

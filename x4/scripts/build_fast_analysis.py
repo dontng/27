@@ -567,6 +567,7 @@ def main():
     nav_html = (
         '<nav>'
         '<a href="index.html">← 四套目录</a>'
+        '<a href="fast-audio.html">🎧 随身听 20 首 MP3</a>'
         '<a href="appendix-1-outline.html">附录一原书提纲</a>'
         '<a href="appendix-2-shizheng.html">附录二时政加练</a>'
         '</nav>'

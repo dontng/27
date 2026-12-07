@@ -7,7 +7,7 @@
   "print_body_pt": 11,
   "artificial_stroke": false,
   "html": "x4/html/fast-analysis.html",
-  "html_sha256": "d34986bd789914b326100994828bd2dfec20d0f2be19046a87e5d58d05accff2",
+  "html_sha256": "34cd5729e05cb134efb66d2a27557c1b1c8ae6a4eb3800f11f195d4ca1964641",
   "subquestions": 40,
   "appendix_bold_phrases_verified": 313,
   "tts_symbol_noise_issues": 0,
@@ -16,7 +16,7 @@
   "source_markdowns": {
     "x4/analysis/fast/q34-fast.md": "095f82092fc73f3852086eb3585c81a485f5ccac0386baa01de2444824379d2c",
     "x4/analysis/fast/q35-fast.md": "e592a3fd2bef711a0d00abc963af06cb4157a0680e3c78c7045a454284236c8a",
-    "x4/analysis/fast/q36-fast.md": "94e8fed89f163359094e50fe1843711315b30587d4247fffe75a587d71e06870",
+    "x4/analysis/fast/q36-fast.md": "50ca34ee43b2e7a2240540f2393757c043232b14653f2d0421e2bf9272abe65a",
     "x4/analysis/fast/q37-fast.md": "e3a7473be72a4914c97ce8b634936fde1196dcd25c775b2fa18ee8ffdaa4cebe",
     "x4/analysis/fast/q38-fast.md": "5c05020fbffa95cbbc37adbae1e33b2d5fec0efa326c994f5e91e766f9939044"
   },
@@ -32,8 +32,8 @@
       "questions": 8
     },
     "x4/analysis/fast/voice/q36-voice.txt": {
-      "sha256": "12f0418e6c029dd454e0fcd382d2ffa971e1f0662bd45eb6e49ac240cff33019",
-      "chars": 2943,
+      "sha256": "e0313a138e04fd0b94304827691e1eccbf055a8df215b1826ad7a706e6629f62",
+      "chars": 2949,
       "questions": 8
     },
     "x4/analysis/fast/voice/q37-voice.txt": {
