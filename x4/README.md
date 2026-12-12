@@ -12,6 +12,7 @@
 | [**网页交互试卷（html/）**](html/index.html) | 沿用肖八及真题考场版式，支持选项自适应分列、答题留白切换与打印（含四套试题 + 两份配套附录 + 分析题极速版 + 随身听） |
 | [**配套附录（背诵提纲 + 时政加练）**](html/appendix-1-outline.html) | 附录一 [分析题背诵提纲 HTML](html/appendix-1-outline.html) / [PDF](pdf/appendix-1-outline.pdf)（支持重点词遮挡自测） · 附录二 [时政补漏加练包 HTML](html/appendix-2-shizheng.html) / [PDF](pdf/appendix-2-shizheng.pdf)（17 题 + 2 篇补漏 + 答案简析） |
 | [**原版 PDF 归档（pdf/）**](pdf/) | [原版试题 PDF](pdf/2027肖秀荣《4套卷》-试题.pdf) · [原版答案解析 PDF](pdf/2027肖秀荣《4套卷》-答案解析.pdf) · [原版附录 PDF](pdf/附录.pdf) |
+| [**张修齐肖四选择题讲解（zhang/sources/）**](zhang/sources/) | 第 1～3 套 Word 原稿 |
 
 ---
 
