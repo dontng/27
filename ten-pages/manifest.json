@@ -2,7 +2,7 @@
   "schema_version": 1,
   "extractor": "ten-pages/scripts/extract_ten_pages.py",
   "source_dir": "ten-pages/sources",
-  "count": 8,
+  "count": 9,
   "files": [
     {
       "lecture": "01",
@@ -91,6 +91,17 @@
       "raw_paragraphs": 1213,
       "extracted_lines": 1213,
       "chars": 53471
+    },
+    {
+      "lecture": "09",
+      "source_file": "sources/09-十页纸-分析题后三页.docx",
+      "original_filename": "09-十页纸-分析题后三页.docx",
+      "note_file": "notes/09-分析题-后三页-思法37与当代38.md",
+      "sha256": "ed55035e525c3a99dfe0b017f77cdf7d0f80cab89ed52b75d1afa85290016938",
+      "bytes": 59997,
+      "raw_paragraphs": 994,
+      "extracted_lines": 994,
+      "chars": 42578
     }
   ]
 }

@@ -39,7 +39,7 @@
 - **肖四总入口**：[四套试卷与分析题手册](x4/README.md)（选择题做整套，35、36、38 先看前两套）。
 - **肖八总入口**：[x8/README.md](x8/README.md)（[分析题预热 x8/analysis/](x8/analysis/README.md) · [选择题底牌与 v4](x8/guide/README.md) · [实刷记录](x8/records/README.md)）
 - **张修齐肖八精讲**：[肖八 8 套精讲](x8/zhang/README.md)
-- **张修齐冲刺十页纸**：[8 讲原件与 8 讲笔记](ten-pages/README.md)
+- **张修齐冲刺十页纸**：[9 讲原件与 9 讲笔记](ten-pages/README.md)
 - **选择题 5 秒速查武器库（[tips/](tips/README.md)）**：[马原秒判与避坑](tips/mayuan-traps.md) · [史纲时间线与会议](tips/shigang-timeline.md) · [思法 5 分与新思想定性](tips/sifa-and-maote.md)（已从 20 讲榨干重构为 3 张极简表）
 
 ---
