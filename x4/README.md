@@ -11,6 +11,7 @@
 | [**分析题终极实战手册（analysis/）**](analysis/README.md) | [**🎧 20 首随身听 MP3**](html/fast-audio.html) · [**🚀 极速过目版（fast/）**](analysis/fast/README.md)（[HTML](html/fast-analysis.html) / [PDF](pdf/fast-analysis.pdf)）· 原版长手册 [**34**](analysis/q34.md) · [**35**](analysis/q35.md) · [**36**](analysis/q36.md) · [**37**](analysis/q37.md) · [**38**](analysis/q38.md) |
 | [**网页交互试卷（html/）**](html/index.html) | 沿用肖八及真题考场版式，支持选项自适应分列、答题留白切换与打印（含四套试题 + 两份配套附录 + 分析题极速版 + 随身听） |
 | [**配套附录（背诵提纲 + 时政加练）**](html/appendix-1-outline.html) | 附录一 [分析题背诵提纲 HTML](html/appendix-1-outline.html) / [PDF](pdf/appendix-1-outline.pdf)（支持重点词遮挡自测） · 附录二 [时政补漏加练包 HTML](html/appendix-2-shizheng.html) / [PDF](pdf/appendix-2-shizheng.pdf)（17 题 + 2 篇补漏 + 答案简析） |
+| [**原版答案与逐题解析（answers/）**](answers/README.md) | 四套 132 道选择题与 20 道分析题参考答案，含原版页码与 [v4 编写要求](guide/README.md) |
 | [**原版 PDF 归档（pdf/）**](pdf/) | [原版试题 PDF](pdf/2027肖秀荣《4套卷》-试题.pdf) · [原版答案解析 PDF](pdf/2027肖秀荣《4套卷》-答案解析.pdf) · [原版附录 PDF](pdf/附录.pdf) |
 | [**张修齐肖四选择题精讲（zhang/）**](zhang/README.md) | 第 1～3 套逐题笔记、复习重点与 [Word 原稿](zhang/sources/) |
 
